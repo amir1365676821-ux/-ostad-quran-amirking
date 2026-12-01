@@ -67,7 +67,7 @@ class MainActivity : Activity() {
         }
 
         addText("📖 استاد قرآن هوشمند", 25f, green)
-        addText("amir$$$king", 19f, gold)
+        addText("amir\$\$\$king", 19f, gold)
         addText("به برنامه قرآنی خود خوش آمدید", 17f, Color.DKGRAY)
 
         addButton("📖 قرآن کریم") {
@@ -99,7 +99,7 @@ class MainActivity : Activity() {
             )
         }
 
-        addText("نسخه ۱.۰ | توسعه‌دهنده: amir$$$king", 13f, Color.GRAY)
+        addText("نسخه ۱.۰ | توسعه‌دهنده: amir\$\$\$king", 13f, Color.GRAY)
 
         scroll.addView(content)
         root.addView(
